@@ -342,7 +342,11 @@ lib:
           fit-spectral-pol: =UNSET 
           pol: IQUV
           auto-mask : =UNSET
-          auto-threshold: 3
+          auto-threshold: 3    
+          multiscale: true
+          # abs-threshold: 1.276e-05
+          multiscale-scales: [0, 3, 9]
+        
         
       image_pol_interval_out:
         _use: lib.steps.wsclean.image_pol
