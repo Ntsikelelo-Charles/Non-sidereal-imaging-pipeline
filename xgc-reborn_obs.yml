@@ -45,7 +45,7 @@ band:
     cal_uvrange: '>600m'
     wsclean_scale: 1.7 asec
     cal_spw: 0:850~900MHz
-    casa_flagdata_uvrange: 0~7000
+    casa_flagdata_uvrange: 0~1000
     casa_flagdata_spw:  '*:540~580MHz, *:935~960MHz, *:1050~1150MHz'
     casa_flagdata_mask: '*:540~580MHz, *:935~960MHz, *:1050~1150MHz'
     casa_flagdata_bpassedges: '*:540~570MHz,*:1010~1150MHz'
