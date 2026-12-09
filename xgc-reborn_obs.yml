@@ -24,9 +24,9 @@ obs:
     crystallball_memory-fraction: 0.5
     wsclean_nchan: 8
     wsclean_size: 8000
-    wsclean_scale: 1.3 asec
     wsclean_auto-threshold: 2
     wsclean_parallel-gridding: 1
+    wsclean_weight: briggs 0.0
     band: UHF
     crystallball_sky-model: data/crystallball/UHF-BAND/fitted.PKS1934.UBand.wsclean.cat.txt
     tricolour_config-cals: data/tricolour/khruschev.yaml
@@ -34,8 +34,8 @@ obs:
 band:
   L:
     cal_uvrange: '>150m'
-    wsclean_weight: briggs 0.0
     cal_spw: 0:1300~1400MHz
+    wsclean_scale: 1.3 asec
     casa_flagdata_uvrange: 0~1000
     casa_flagdata_spw: '*:1160MHz~1180MHz,*:1200MHz~1280MHz,*:1540MHz~1580MHz'
     casa_flagdata_mask: '*:900MHz~1080MHz, *:1080MHz~1095MHz, *:1166MHz~1300MHz, *:1375MHz~1387MHz,
@@ -43,7 +43,7 @@ band:
     casa_flagdata_bpassedges: '*:856~903MHz,*:1658~1800MHz,*:1419.8~1421.3MHz'
   UHF:
     cal_uvrange: '>600m'
-    wsclean_weight: briggs -0.5
+    wsclean_scale: 1.7 asec
     cal_spw: 0:850~900MHz
     casa_flagdata_uvrange: 0~7000
     casa_flagdata_spw:  '*:540~580MHz, *:935~960MHz, *:1050~1150MHz'
